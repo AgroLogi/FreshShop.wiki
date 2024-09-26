@@ -1,5 +1,0 @@
-
-The FreshShop e-commerce application is designed to deliver a seamless shopping experience, utilizing modern technologies like Next.js, Strapi CMS, shadcn UI components, and Axios for API requests. The app is highly modular, with reusable components for managing product listings, categories, the shopping cart, user authentication, and orders. Styling is handled through Tailwind CSS, ensuring responsive and adaptive design across all devices.
-This document explains the purpose and function of key components, including the API Utilities and the Header, Sidebar, CategoryList, ProductList, ProductDialogBox, Banner . component, in a structured and professional format.
-
-
