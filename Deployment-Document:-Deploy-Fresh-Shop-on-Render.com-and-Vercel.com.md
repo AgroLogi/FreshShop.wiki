@@ -13,9 +13,19 @@ This document outlines the deployment process for your e-commerce application, w
 2. Choose Build Pack: Select "Node.js" as the build pack.
 3. Code Source: Select "Git" and connect your GitHub repository containing the Strapi backend code (server folder).
 ### **Environment Variables:**
-* Create an environment variable named DATABASE_CLIENT and set it to the database connection string for your Strapi project. You can find this information in your Strapi configuration or environment variables.
-* Consider adding additional environment variables for security measures like API keys or secret tokens. (Store them securely in Render).
-* Web Port: Set the "Web Port" to 1337 (default Strapi port). This can be changed if needed.
+* # Database
+*   DATABASE_CLIENT=xxxxx
+*   DATABASE_HOST=xxxxx
+*   DATABASE_PORT=xxxx
+*   DATABASE_NAME=xxx
+*   DATABASE_USERNAME=xxxxx
+*   DATABASE_PASSWORD=xxxx
+*   DATABASE_SSL=false
+* #Object Storage : Cloudnary
+*   CLOUDINARY_NAME = xxxx
+*   CLOUDINARY_KEY = xxxx
+*   CLOUDINARY_SECRET = xxxxx
+
 * Review and Deploy: Review the configuration and click "Create Service" to deploy your Strapi backend.
 
 ### 2. Frontend Deployment (Vercel):
